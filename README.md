@@ -57,6 +57,9 @@ This pipeline ensures **scalability, reusability, and performance optimization**
  **Live Dashboard:**  
 🔗 https://public.tableau.com/app/profile/rushali.sreedhar/viz/Marekt_Analysis_Dashboard/Dashboard1
 
+<img width="1280" height="694" alt="image" src="https://github.com/user-attachments/assets/2d94cba7-8257-4ca3-8283-071a292d1aa7" />
+
+
 ---
 
 ## Key Features
